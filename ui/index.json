@@ -12,8 +12,7 @@
    "id": "pebble",
    "name": "Pebble",
    "names": {
-    "el": "Βότσαλο",
-    "de": "Kiesel"
+    "el": "Βότσαλο"
    },
    "files": {
     "tap": "pebble/tap.mp3",
@@ -31,8 +30,7 @@
    "id": "keys",
    "name": "Keys",
    "names": {
-    "el": "Πλήκτρα",
-    "de": "Tasten"
+    "el": "Πλήκτρα"
    },
    "files": {
     "tap": "keys/tap.mp3",
@@ -50,8 +48,7 @@
    "id": "crystal",
    "name": "Crystal",
    "names": {
-    "el": "Κρύσταλλο",
-    "de": "Kristall"
+    "el": "Κρύσταλλο"
    },
    "files": {
     "tap": "crystal/tap.mp3",
