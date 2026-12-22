@@ -300,6 +300,361 @@
     89
    ],
    "layers": 2
+  },
+  {
+   "id": "kit-boom",
+   "name": "Boom Kit",
+   "names": {
+    "el": "Kit Boom"
+   },
+   "category": "Drum kits",
+   "kind": "drums",
+   "lic": "cc0",
+   "by": "orOS (synthesized, tools/build-kits.js)",
+   "url": "https://github.com/koulaxizis/oros-sounds",
+   "sfz": "instrument.sfz",
+   "files": 12,
+   "bytes": 98588,
+   "keys": [
+    36,
+    70
+   ],
+   "layers": 1,
+   "desc": "Deep, long kick and classic analogue-style hats",
+   "drums": {
+    "36": {
+     "en": "Kick",
+     "el": "Μπότα"
+    },
+    "37": {
+     "en": "Rim",
+     "el": "Rim"
+    },
+    "38": {
+     "en": "Snare",
+     "el": "Ταμπούρο"
+    },
+    "39": {
+     "en": "Clap",
+     "el": "Παλαμάκια"
+    },
+    "41": {
+     "en": "Low tom",
+     "el": "Χαμηλό τομ"
+    },
+    "42": {
+     "en": "Closed hat",
+     "el": "Κλειστό hi-hat"
+    },
+    "45": {
+     "en": "Mid tom",
+     "el": "Μεσαίο τομ"
+    },
+    "46": {
+     "en": "Open hat",
+     "el": "Ανοιχτό hi-hat"
+    },
+    "48": {
+     "en": "High tom",
+     "el": "Ψηλό τομ"
+    },
+    "49": {
+     "en": "Crash",
+     "el": "Crash"
+    },
+    "51": {
+     "en": "Ride",
+     "el": "Ride"
+    },
+    "70": {
+     "en": "Shaker",
+     "el": "Shaker"
+    }
+   }
+  },
+  {
+   "id": "kit-trap",
+   "name": "Trap Kit",
+   "names": {
+    "el": "Kit Trap"
+   },
+   "category": "Drum kits",
+   "kind": "drums",
+   "lic": "cc0",
+   "by": "orOS (synthesized, tools/build-kits.js)",
+   "url": "https://github.com/koulaxizis/oros-sounds",
+   "sfz": "instrument.sfz",
+   "files": 12,
+   "bytes": 97479,
+   "keys": [
+    36,
+    70
+   ],
+   "layers": 1,
+   "desc": "Long, gritty sub kick, tight snare and crisp hats",
+   "drums": {
+    "36": {
+     "en": "Kick",
+     "el": "Μπότα"
+    },
+    "37": {
+     "en": "Rim",
+     "el": "Rim"
+    },
+    "38": {
+     "en": "Snare",
+     "el": "Ταμπούρο"
+    },
+    "39": {
+     "en": "Clap",
+     "el": "Παλαμάκια"
+    },
+    "41": {
+     "en": "Low tom",
+     "el": "Χαμηλό τομ"
+    },
+    "42": {
+     "en": "Closed hat",
+     "el": "Κλειστό hi-hat"
+    },
+    "45": {
+     "en": "Mid tom",
+     "el": "Μεσαίο τομ"
+    },
+    "46": {
+     "en": "Open hat",
+     "el": "Ανοιχτό hi-hat"
+    },
+    "48": {
+     "en": "High tom",
+     "el": "Ψηλό τομ"
+    },
+    "49": {
+     "en": "Crash",
+     "el": "Crash"
+    },
+    "51": {
+     "en": "Ride",
+     "el": "Ride"
+    },
+    "70": {
+     "en": "Shaker",
+     "el": "Shaker"
+    }
+   }
+  },
+  {
+   "id": "kit-lofi",
+   "name": "Lo-fi Kit",
+   "names": {
+    "el": "Kit Lo-fi"
+   },
+   "category": "Drum kits",
+   "kind": "drums",
+   "lic": "cc0",
+   "by": "orOS (synthesized, tools/build-kits.js)",
+   "url": "https://github.com/koulaxizis/oros-sounds",
+   "sfz": "instrument.sfz",
+   "files": 12,
+   "bytes": 82928,
+   "keys": [
+    36,
+    70
+   ],
+   "layers": 1,
+   "desc": "Soft, dusty, low-bit drums",
+   "drums": {
+    "36": {
+     "en": "Kick",
+     "el": "Μπότα"
+    },
+    "37": {
+     "en": "Rim",
+     "el": "Rim"
+    },
+    "38": {
+     "en": "Snare",
+     "el": "Ταμπούρο"
+    },
+    "39": {
+     "en": "Clap",
+     "el": "Παλαμάκια"
+    },
+    "41": {
+     "en": "Low tom",
+     "el": "Χαμηλό τομ"
+    },
+    "42": {
+     "en": "Closed hat",
+     "el": "Κλειστό hi-hat"
+    },
+    "45": {
+     "en": "Mid tom",
+     "el": "Μεσαίο τομ"
+    },
+    "46": {
+     "en": "Open hat",
+     "el": "Ανοιχτό hi-hat"
+    },
+    "48": {
+     "en": "High tom",
+     "el": "Ψηλό τομ"
+    },
+    "49": {
+     "en": "Crash",
+     "el": "Crash"
+    },
+    "51": {
+     "en": "Ride",
+     "el": "Ride"
+    },
+    "70": {
+     "en": "Shaker",
+     "el": "Shaker"
+    }
+   }
+  },
+  {
+   "id": "kit-house",
+   "name": "House Kit",
+   "names": {
+    "el": "Kit House"
+   },
+   "category": "Drum kits",
+   "kind": "drums",
+   "lic": "cc0",
+   "by": "orOS (synthesized, tools/build-kits.js)",
+   "url": "https://github.com/koulaxizis/oros-sounds",
+   "sfz": "instrument.sfz",
+   "files": 12,
+   "bytes": 95025,
+   "keys": [
+    36,
+    70
+   ],
+   "layers": 1,
+   "desc": "Punchy short kick, bright clap and open hats",
+   "drums": {
+    "36": {
+     "en": "Kick",
+     "el": "Μπότα"
+    },
+    "37": {
+     "en": "Rim",
+     "el": "Rim"
+    },
+    "38": {
+     "en": "Snare",
+     "el": "Ταμπούρο"
+    },
+    "39": {
+     "en": "Clap",
+     "el": "Παλαμάκια"
+    },
+    "41": {
+     "en": "Low tom",
+     "el": "Χαμηλό τομ"
+    },
+    "42": {
+     "en": "Closed hat",
+     "el": "Κλειστό hi-hat"
+    },
+    "45": {
+     "en": "Mid tom",
+     "el": "Μεσαίο τομ"
+    },
+    "46": {
+     "en": "Open hat",
+     "el": "Ανοιχτό hi-hat"
+    },
+    "48": {
+     "en": "High tom",
+     "el": "Ψηλό τομ"
+    },
+    "49": {
+     "en": "Crash",
+     "el": "Crash"
+    },
+    "51": {
+     "en": "Ride",
+     "el": "Ride"
+    },
+    "70": {
+     "en": "Shaker",
+     "el": "Shaker"
+    }
+   }
+  },
+  {
+   "id": "kit-greek",
+   "name": "Greek Percussion",
+   "names": {
+    "el": "Ελληνικά κρουστά"
+   },
+   "category": "Drum kits",
+   "kind": "drums",
+   "lic": "cc0",
+   "by": "orOS (synthesized, tools/build-kits.js)",
+   "url": "https://github.com/koulaxizis/oros-sounds",
+   "sfz": "instrument.sfz",
+   "files": 12,
+   "bytes": 37836,
+   "keys": [
+    36,
+    47
+   ],
+   "layers": 1,
+   "desc": "Toumbeleki, daouli, def and zilia, synthesized",
+   "drums": {
+    "36": {
+     "en": "Daouli boom",
+     "el": "Νταούλι (μπάσο)"
+    },
+    "37": {
+     "en": "Daouli stick",
+     "el": "Νταούλι (βέργα)"
+    },
+    "38": {
+     "en": "Doum",
+     "el": "Τουμπελέκι ντουμ"
+    },
+    "39": {
+     "en": "Tek",
+     "el": "Τουμπελέκι τεκ"
+    },
+    "40": {
+     "en": "Ka",
+     "el": "Τουμπελέκι κα"
+    },
+    "41": {
+     "en": "Slap",
+     "el": "Τουμπελέκι slap"
+    },
+    "42": {
+     "en": "Def jingles",
+     "el": "Ντέφι (ζίλια)"
+    },
+    "43": {
+     "en": "Def hit",
+     "el": "Ντέφι (χτύπημα)"
+    },
+    "44": {
+     "en": "Zilia",
+     "el": "Ζίλια δαχτύλων"
+    },
+    "45": {
+     "en": "Shaker",
+     "el": "Shaker"
+    },
+    "46": {
+     "en": "Daouli open",
+     "el": "Νταούλι (ανοιχτό)"
+    },
+    "47": {
+     "en": "Wood",
+     "el": "Ξύλο"
+    }
+   }
   }
  ]
 }

@@ -18,6 +18,7 @@ A pack is a folder with `instrument.sfz` (the subset Studio plays, see
 |---|---|---|
 | [VS Chamber Orchestra: Community Edition](https://github.com/sgossner/VSCO-2-CE) (Versilian Studios; Sam Gossner, Simon Dalzell; sample cutting Elan Hickler/Soundemote) | CC0 1.0 | `vsco-*` (14) |
 | [Salamander Grand Piano V3](https://archive.org/details/SalamanderGrandPianoV3) (Alexander Holm; SFZ by kinwie, [sfzinstruments](https://github.com/sfzinstruments/SalamanderGrandPiano)), changed: 4 of 16 velocity layers, no release noises, trimmed, MP3 | CC BY 3.0 | `salamander-grand-piano` |
+| Synthesized by orOS (`tools/build-kits.js`, no samples from elsewhere): drum kits Boom, Trap, Lo-fi, House and Greek percussion (daouli, toumbeleki, def, zilia), 12 sounds each on General MIDI keys, names per key in EN and EL (`drums`) | CC0 1.0 | `kit-*` (5) |
 
 `samples/index.json` lists single sounds (hits, swells, rolls) in groups;
 Studio adds one as an audio clip with its licence card filled in.
@@ -49,6 +50,7 @@ node tools/build-vsco.js <VSCO-2-CE checkout> <folder with its .sfz files>
 node tools/build-salamander.js <SalamanderGrandPiano checkout>
 node tools/build-samples.js <VSCO-2-CE checkout>
 node tools/build-ui.js            # from packs/, needs ffmpeg
+node tools/build-kits.js          # synthesizes the kit-* drum kits, needs ffmpeg
 node tools/check.js
 ```
 
