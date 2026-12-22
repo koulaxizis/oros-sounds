@@ -5,16 +5,14 @@
    "id": "drums",
    "name": "Drums",
    "names": {
-    "el": "Τύμπανα και ταμπούρα",
-    "de": "Trommeln"
+    "el": "Τύμπανα και ταμπούρα"
    },
    "items": [
     {
      "id": "bass-drum-hit",
      "name": "Bass drum hit",
      "names": {
-      "el": "Μεγάλο τύμπανο, χτύπημα",
-      "de": "Große Trommel, Schlag"
+      "el": "Μεγάλο τύμπανο, χτύπημα"
      },
      "file": "drums/bass-drum-hit.mp3",
      "bytes": 50006,
@@ -27,8 +25,7 @@
      "id": "bass-drum-rub",
      "name": "Bass drum rub",
      "names": {
-      "el": "Μεγάλο τύμπανο, τρίψιμο",
-      "de": "Große Trommel, gerieben"
+      "el": "Μεγάλο τύμπανο, τρίψιμο"
      },
      "file": "drums/bass-drum-rub.mp3",
      "bytes": 165369,
@@ -41,8 +38,7 @@
      "id": "snare-hit",
      "name": "Snare hit",
      "names": {
-      "el": "Ταμπούρο, χτύπημα",
-      "de": "Kleine Trommel, Schlag"
+      "el": "Ταμπούρο, χτύπημα"
      },
      "file": "drums/snare-hit.mp3",
      "bytes": 21551,
@@ -55,8 +51,7 @@
      "id": "snare-hit-off",
      "name": "Snare hit, snares off",
      "names": {
-      "el": "Ταμπούρο χωρίς σπιράλ",
-      "de": "Kleine Trommel ohne Teppich"
+      "el": "Ταμπούρο χωρίς σπιράλ"
      },
      "file": "drums/snare-hit-off.mp3",
      "bytes": 14591,
@@ -69,8 +64,7 @@
      "id": "snare-taps",
      "name": "Snare taps",
      "names": {
-      "el": "Ταμπούρο, ελαφριά χτυπήματα",
-      "de": "Kleine Trommel, Tupfer"
+      "el": "Ταμπούρο, ελαφριά χτυπήματα"
      },
      "file": "drums/snare-taps.mp3",
      "bytes": 16987,
@@ -83,8 +77,7 @@
      "id": "snare-roll",
      "name": "Snare roll",
      "names": {
-      "el": "Ταμπούρο, τρέμολο",
-      "de": "Kleine Trommel, Wirbel"
+      "el": "Ταμπούρο, τρέμολο"
      },
      "file": "drums/snare-roll.mp3",
      "bytes": 189268,
@@ -97,8 +90,7 @@
      "id": "conga-high",
      "name": "Conga, high",
      "names": {
-      "el": "Κόνγκα, ψηλή",
-      "de": "Conga, hoch"
+      "el": "Κόνγκα, ψηλή"
      },
      "file": "drums/conga-high.mp3",
      "bytes": 15035,
@@ -111,8 +103,7 @@
      "id": "conga-mid",
      "name": "Conga, middle",
      "names": {
-      "el": "Κόνγκα, μεσαία",
-      "de": "Conga, mittel"
+      "el": "Κόνγκα, μεσαία"
      },
      "file": "drums/conga-mid.mp3",
      "bytes": 12391,
@@ -125,8 +116,7 @@
      "id": "conga-low",
      "name": "Conga, low",
      "names": {
-      "el": "Κόνγκα, χαμηλή",
-      "de": "Conga, tief"
+      "el": "Κόνγκα, χαμηλή"
      },
      "file": "drums/conga-low.mp3",
      "bytes": 8957,
@@ -139,8 +129,7 @@
      "id": "log-drum-high",
      "name": "Log drum, high",
      "names": {
-      "el": "Ξύλινο τύμπανο, ψηλό",
-      "de": "Schlitztrommel, hoch"
+      "el": "Ξύλινο τύμπανο, ψηλό"
      },
      "file": "drums/log-drum-high.mp3",
      "bytes": 12494,
@@ -153,8 +142,7 @@
      "id": "log-drum-low",
      "name": "Log drum, low",
      "names": {
-      "el": "Ξύλινο τύμπανο, χαμηλό",
-      "de": "Schlitztrommel, tief"
+      "el": "Ξύλινο τύμπανο, χαμηλό"
      },
      "file": "drums/log-drum-low.mp3",
      "bytes": 11534,
@@ -169,16 +157,14 @@
    "id": "cymbals",
    "name": "Cymbals and gong",
    "names": {
-    "el": "Πιατίνια και γκονγκ",
-    "de": "Becken und Gong"
+    "el": "Πιατίνια και γκονγκ"
    },
    "items": [
     {
      "id": "crash",
      "name": "Crash cymbals",
      "names": {
-      "el": "Πιατίνια, χτύπημα",
-      "de": "Becken, Schlag"
+      "el": "Πιατίνια, χτύπημα"
      },
      "file": "cymbals/crash.mp3",
      "bytes": 204940,
@@ -191,8 +177,7 @@
      "id": "suspended-hit",
      "name": "Suspended cymbal hit",
      "names": {
-      "el": "Κρεμαστό πιατίνι, χτύπημα",
-      "de": "Hängebecken, Schlag"
+      "el": "Κρεμαστό πιατίνι, χτύπημα"
      },
      "file": "cymbals/suspended-hit.mp3",
      "bytes": 230266,
@@ -205,8 +190,7 @@
      "id": "suspended-stick",
      "name": "Suspended cymbal, stick",
      "names": {
-      "el": "Κρεμαστό πιατίνι, μπαγκέτα",
-      "de": "Hängebecken, Stock"
+      "el": "Κρεμαστό πιατίνι, μπαγκέτα"
      },
      "file": "cymbals/suspended-stick.mp3",
      "bytes": 220078,
@@ -219,8 +203,7 @@
      "id": "swell-short",
      "name": "Cymbal swell, short",
      "names": {
-      "el": "Φούσκωμα πιατινιού, σύντομο",
-      "de": "Beckenwirbel, kurz"
+      "el": "Φούσκωμα πιατινιού, σύντομο"
      },
      "file": "cymbals/swell-short.mp3",
      "bytes": 226305,
@@ -233,8 +216,7 @@
      "id": "swell-medium",
      "name": "Cymbal swell, medium",
      "names": {
-      "el": "Φούσκωμα πιατινιού, μεσαίο",
-      "de": "Beckenwirbel, mittel"
+      "el": "Φούσκωμα πιατινιού, μεσαίο"
      },
      "file": "cymbals/swell-medium.mp3",
      "bytes": 223013,
@@ -247,8 +229,7 @@
      "id": "swell-long",
      "name": "Cymbal swell, long",
      "names": {
-      "el": "Φούσκωμα πιατινιού, μακρύ",
-      "de": "Beckenwirbel, lang"
+      "el": "Φούσκωμα πιατινιού, μακρύ"
      },
      "file": "cymbals/swell-long.mp3",
      "bytes": 221825,
@@ -261,8 +242,7 @@
      "id": "bowed-cymbal",
      "name": "Bowed cymbal",
      "names": {
-      "el": "Πιατίνι με δοξάρι",
-      "de": "Gestrichenes Becken"
+      "el": "Πιατίνι με δοξάρι"
      },
      "file": "cymbals/bowed-cymbal.mp3",
      "bytes": 50342,
@@ -275,8 +255,7 @@
      "id": "gong",
      "name": "Gong",
      "names": {
-      "el": "Γκονγκ",
-      "de": "Gong"
+      "el": "Γκονγκ"
      },
      "file": "cymbals/gong.mp3",
      "bytes": 179622,
@@ -289,8 +268,7 @@
      "id": "gong-scrape",
      "name": "Gong scrape",
      "names": {
-      "el": "Γκονγκ, ξύσιμο",
-      "de": "Gong, geschabt"
+      "el": "Γκονγκ, ξύσιμο"
      },
      "file": "cymbals/gong-scrape.mp3",
      "bytes": 161392,
@@ -305,16 +283,14 @@
    "id": "small",
    "name": "Small percussion",
    "names": {
-    "el": "Μικρά κρουστά",
-    "de": "Kleines Schlagwerk"
+    "el": "Μικρά κρουστά"
    },
    "items": [
     {
      "id": "tambourine-hit",
      "name": "Tambourine hit",
      "names": {
-      "el": "Ντέφι, χτύπημα",
-      "de": "Tamburin, Schlag"
+      "el": "Ντέφι, χτύπημα"
      },
      "file": "small/tambourine-hit.mp3",
      "bytes": 24557,
@@ -327,8 +303,7 @@
      "id": "tambourine-shake",
      "name": "Tambourine shake",
      "names": {
-      "el": "Ντέφι, κούνημα",
-      "de": "Tamburin, geschüttelt"
+      "el": "Ντέφι, κούνημα"
      },
      "file": "small/tambourine-shake.mp3",
      "bytes": 18896,
@@ -341,8 +316,7 @@
      "id": "tambourine-roll",
      "name": "Tambourine roll",
      "names": {
-      "el": "Ντέφι, τρέμολο",
-      "de": "Tamburin, Wirbel"
+      "el": "Ντέφι, τρέμολο"
      },
      "file": "small/tambourine-roll.mp3",
      "bytes": 288879,
@@ -355,8 +329,7 @@
      "id": "cowbell",
      "name": "Cowbell",
      "names": {
-      "el": "Κουδούνα",
-      "de": "Kuhglocke"
+      "el": "Κουδούνα"
      },
      "file": "small/cowbell.mp3",
      "bytes": 15141,
@@ -369,8 +342,7 @@
      "id": "claves",
      "name": "Claves",
      "names": {
-      "el": "Κλάβες",
-      "de": "Claves"
+      "el": "Κλάβες"
      },
      "file": "small/claves.mp3",
      "bytes": 14772,
@@ -383,8 +355,7 @@
      "id": "guiro",
      "name": "Guiro",
      "names": {
-      "el": "Γκουίρο",
-      "de": "Guiro"
+      "el": "Γκουίρο"
      },
      "file": "small/guiro.mp3",
      "bytes": 12682,
@@ -397,8 +368,7 @@
      "id": "triangle",
      "name": "Triangle",
      "names": {
-      "el": "Τρίγωνο",
-      "de": "Triangel"
+      "el": "Τρίγωνο"
      },
      "file": "small/triangle.mp3",
      "bytes": 89919,
@@ -411,8 +381,7 @@
      "id": "triangle-muted",
      "name": "Triangle, muted",
      "names": {
-      "el": "Τρίγωνο, πνιχτό",
-      "de": "Triangel, gedämpft"
+      "el": "Τρίγωνο, πνιχτό"
      },
      "file": "small/triangle-muted.mp3",
      "bytes": 11021,
@@ -425,8 +394,7 @@
      "id": "sleigh-bells",
      "name": "Sleigh bells",
      "names": {
-      "el": "Κουδουνάκια έλκηθρου",
-      "de": "Schlittenglocken"
+      "el": "Κουδουνάκια έλκηθρου"
      },
      "file": "small/sleigh-bells.mp3",
      "bytes": 38880,
@@ -439,8 +407,7 @@
      "id": "bell-tree",
      "name": "Bell tree",
      "names": {
-      "el": "Δέντρο καμπανακιών",
-      "de": "Schellenbaum"
+      "el": "Δέντρο καμπανακιών"
      },
      "file": "small/bell-tree.mp3",
      "bytes": 54550,
@@ -453,8 +420,7 @@
      "id": "vibraslap",
      "name": "Vibraslap",
      "names": {
-      "el": "Βιμπρασλάπ",
-      "de": "Vibraslap"
+      "el": "Βιμπρασλάπ"
      },
      "file": "small/vibraslap.mp3",
      "bytes": 21501,
@@ -467,8 +433,7 @@
      "id": "ratchet",
      "name": "Ratchet",
      "names": {
-      "el": "Ροκάνα",
-      "de": "Ratsche"
+      "el": "Ροκάνα"
      },
      "file": "small/ratchet.mp3",
      "bytes": 226853,
@@ -481,8 +446,7 @@
      "id": "anvil",
      "name": "Anvil",
      "names": {
-      "el": "Αμόνι",
-      "de": "Amboss"
+      "el": "Αμόνι"
      },
      "file": "small/anvil.mp3",
      "bytes": 27598,
@@ -495,8 +459,7 @@
      "id": "brake-drum",
      "name": "Brake drum",
      "names": {
-      "el": "Ταμπούρο φρένου",
-      "de": "Bremstrommel"
+      "el": "Ταμπούρο φρένου"
      },
      "file": "small/brake-drum.mp3",
      "bytes": 22285,

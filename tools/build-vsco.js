@@ -39,95 +39,73 @@ const PACKS = [
   ["vsco-tuba", "Tuba", "Brass", "TubaSus", 2, 8, "bass"],
   ["vsco-percussion", "Orchestral Percussion", "Percussion", "GM-StylePerc", 2, 6, "drums"]
 ];
-// the names in Studio's other languages (Studio shows `name` otherwise)
+// the names in Greek (Studio shows `name`, English, otherwise)
 const NAMES = {
  "Upright Piano": {
-  "el": "Όρθιο πιάνο",
-  "de": "Klavier"
+  "el": "Όρθιο πιάνο"
  },
  "Pipe Organ": {
-  "el": "Εκκλησιαστικό όργανο",
-  "de": "Pfeifenorgel"
+  "el": "Εκκλησιαστικό όργανο"
  },
  "Violin Section": {
-  "el": "Βιολιά (ομάδα)",
-  "de": "Violinen"
+  "el": "Βιολιά (ομάδα)"
  },
  "Viola Section": {
-  "el": "Βιόλες (ομάδα)",
-  "de": "Bratschen"
+  "el": "Βιόλες (ομάδα)"
  },
  "Cello Section": {
-  "el": "Τσέλα (ομάδα)",
-  "de": "Celli"
+  "el": "Τσέλα (ομάδα)"
  },
  "Contrabass": {
-  "el": "Κοντραμπάσο",
-  "de": "Kontrabass"
+  "el": "Κοντραμπάσο"
  },
  "Violins Pizzicato": {
-  "el": "Βιολιά πιτσικάτο",
-  "de": "Violinen pizzicato"
+  "el": "Βιολιά πιτσικάτο"
  },
  "Harp": {
-  "el": "Άρπα",
-  "de": "Harfe"
+  "el": "Άρπα"
  },
  "Flute": {
-  "el": "Φλάουτο",
-  "de": "Flöte"
+  "el": "Φλάουτο"
  },
  "Oboe": {
-  "el": "Όμποε",
-  "de": "Oboe"
+  "el": "Όμποε"
  },
  "Clarinet": {
-  "el": "Κλαρινέτο",
-  "de": "Klarinette"
+  "el": "Κλαρινέτο"
  },
  "Bassoon": {
-  "el": "Φαγκότο",
-  "de": "Fagott"
+  "el": "Φαγκότο"
  },
  "French Horn": {
-  "el": "Κόρνο",
-  "de": "Horn"
+  "el": "Κόρνο"
  },
  "Trumpet": {
-  "el": "Τρομπέτα",
-  "de": "Trompete"
+  "el": "Τρομπέτα"
  },
  "Trombone": {
-  "el": "Τρομπόνι",
-  "de": "Posaune"
+  "el": "Τρομπόνι"
  },
  "Tuba": {
-  "el": "Τούμπα",
-  "de": "Tuba"
+  "el": "Τούμπα"
  },
  "Glockenspiel": {
-  "el": "Γκλόκενσπιλ",
-  "de": "Glockenspiel"
+  "el": "Γκλόκενσπιλ"
  },
  "Marimba": {
-  "el": "Μαρίμπα",
-  "de": "Marimba"
+  "el": "Μαρίμπα"
  },
  "Xylophone": {
-  "el": "Ξυλόφωνο",
-  "de": "Xylofon"
+  "el": "Ξυλόφωνο"
  },
  "Timpani": {
-  "el": "Τύμπανα (timpani)",
-  "de": "Pauken"
+  "el": "Τύμπανα (timpani)"
  },
  "Orchestral Percussion": {
-  "el": "Ορχηστρικά κρουστά",
-  "de": "Orchesterschlagwerk"
+  "el": "Ορχηστρικά κρουστά"
  },
  "Tubular Bells": {
-  "el": "Σωληνωτές καμπάνες",
-  "de": "Röhrenglocken"
+  "el": "Σωληνωτές καμπάνες"
  }
 };
 const FADE = 0.5;
