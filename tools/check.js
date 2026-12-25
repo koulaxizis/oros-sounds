@@ -12,6 +12,7 @@ const SFZ = require("./sfz-read.js");
 const root = path.join(__dirname, "..", "packs");
 const idx = JSON.parse(fs.readFileSync(path.join(root, "index.json"), "utf8"));
 const LICS = ["cc0", "pd", "by", "by-sa"];
+const MIN_SAMPLE = 1000;   // bytes
 let bad = 0;
 const fail = (m) => { console.log("FAIL " + m); bad++; };
 const dirs = fs.readdirSync(root).filter((d) => fs.statSync(path.join(root, d)).isDirectory()).sort();
@@ -28,6 +29,9 @@ idx.packs.forEach((p) => {
   const files = fs.readdirSync(dir).filter((f) => /\.(mp3|wav|flac|ogg)$/.test(f));
   const used = new Set(regions.map((r) => r.sample));
   used.forEach((f) => { if (files.indexOf(f) < 0) fail(p.id + ": missing " + f); });
+  // An encoder that got silence writes a tag and no audio (253 bytes, two
+  // vsco-percussion taps until 2026-12-22): orOS cannot decode such a file.
+  files.forEach((f) => { if (fs.statSync(path.join(dir, f)).size < MIN_SAMPLE) fail(p.id + ": " + f + " has no audio"); });
   files.forEach((f) => { if (!used.has(f)) fail(p.id + ": unused " + f); });
   const bytes = files.reduce((n, f) => n + fs.statSync(path.join(dir, f)).size, 0) + Buffer.byteLength(text);
   if (bytes !== p.bytes) fail(p.id + ": bytes " + bytes + " vs " + p.bytes);
@@ -56,6 +60,7 @@ sidx.groups.forEach((g) => {
     const f = path.join(sroot, x.file);
     if (!fs.existsSync(f)) return fail("samples: missing " + x.file);
     if (fs.statSync(f).size !== x.bytes) fail("samples: bytes " + x.file);
+    if (fs.statSync(f).size < MIN_SAMPLE) fail("samples: " + x.file + " has no audio");
     if (!(x.dur > 0 && x.dur <= 30)) fail("samples: duration " + x.file);
   });
 });

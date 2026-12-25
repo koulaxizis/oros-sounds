@@ -39,13 +39,11 @@ ampeg_attack=0.001
 <region> sample=cowbell1_hit_v4_rr1_sum.mp3 lokey=56 hikey=56 pitch_keycenter=56 lovel=95 hivel=127 volume=4 ampeg_release=3
 <region> sample=suscymb1-hitstick_f_rr1.mp3 lokey=59 hikey=59 pitch_keycenter=59 lovel=0 hivel=94 volume=11 ampeg_release=6
 <region> sample=suscymb1-hitstick_fff_rr1.mp3 lokey=59 hikey=59 pitch_keycenter=59 lovel=95 hivel=127 volume=4 ampeg_release=6
-<region> sample=quinto-tap1_v1_rr1_sum.mp3 lokey=60 hikey=60 pitch_keycenter=60 lovel=0 hivel=127 volume=20 ampeg_release=3
 <region> sample=quinto-hitn_v2_rr1_sum.mp3 lokey=61 hikey=61 pitch_keycenter=61 lovel=0 hivel=83 volume=14 ampeg_release=3
 <region> sample=quinto-hitn_v3_rr1_sum.mp3 lokey=61 hikey=61 pitch_keycenter=61 lovel=84 hivel=127 volume=9 ampeg_release=3
 <region> sample=conga-tap1_v1_rr1_sum.mp3 lokey=62 hikey=62 pitch_keycenter=62 lovel=0 hivel=127 volume=20 ampeg_release=3
 <region> sample=conga-hitn_v2_rr1_sum.mp3 lokey=63 hikey=63 pitch_keycenter=63 lovel=0 hivel=83 volume=14 ampeg_release=3
 <region> sample=conga-hitn_v3_rr1_sum.mp3 lokey=63 hikey=63 pitch_keycenter=63 lovel=84 hivel=127 volume=9 ampeg_release=3
-<region> sample=tumba-tap1_v1_rr1_sum.mp3 lokey=64 hikey=64 pitch_keycenter=64 lovel=0 hivel=127 volume=30 ampeg_release=3
 <region> sample=tumba-hitn_v2_rr1_sum.mp3 lokey=65 hikey=65 pitch_keycenter=65 lovel=0 hivel=83 volume=20 ampeg_release=3
 <region> sample=tumba-hitn_v3_rr1_sum.mp3 lokey=65 hikey=65 pitch_keycenter=65 lovel=84 hivel=127 volume=16 ampeg_release=3
 <region> sample=anvil_hit1_v2_sum.mp3 lokey=67 hikey=67 pitch_keycenter=67 lovel=0 hivel=83 volume=14 ampeg_release=3
