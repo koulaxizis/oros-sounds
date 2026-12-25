@@ -1,0 +1,16 @@
+// Greek Percussion (koulaxizis/oros-sounds, tools/build-kits.js): every sound synthesized in code.
+// Our own work, CC0 1.0. General MIDI drum keys.
+<global>
+ampeg_attack=0.0005 amp_veltrack=80
+<region> sample=36-daouli-boom.mp3 lokey=36 hikey=36 pitch_keycenter=36 lovel=0 hivel=127 volume=0 ampeg_release=0.64
+<region> sample=37-daouli-stick.mp3 lokey=37 hikey=37 pitch_keycenter=37 lovel=0 hivel=127 volume=-5 ampeg_release=0.09
+<region> sample=38-doum.mp3 lokey=38 hikey=38 pitch_keycenter=38 lovel=0 hivel=127 volume=-1 ampeg_release=0.46
+<region> sample=39-tek.mp3 lokey=39 hikey=39 pitch_keycenter=39 lovel=0 hivel=127 volume=-4 ampeg_release=0.12
+<region> sample=40-ka.mp3 lokey=40 hikey=40 pitch_keycenter=40 lovel=0 hivel=127 volume=-8 ampeg_release=0.09
+<region> sample=41-slap.mp3 lokey=41 hikey=41 pitch_keycenter=41 lovel=0 hivel=127 volume=-4 ampeg_release=0.06
+<region> sample=42-def-jingles.mp3 lokey=42 hikey=42 pitch_keycenter=42 lovel=0 hivel=127 volume=-10 ampeg_release=0.27
+<region> sample=43-def-hit.mp3 lokey=43 hikey=43 pitch_keycenter=43 lovel=0 hivel=127 volume=-6 ampeg_release=0.31
+<region> sample=44-zilia.mp3 lokey=44 hikey=44 pitch_keycenter=44 lovel=0 hivel=127 volume=-14 ampeg_release=0.78
+<region> sample=45-shaker.mp3 lokey=45 hikey=45 pitch_keycenter=45 lovel=0 hivel=127 volume=-12 ampeg_release=0.13
+<region> sample=46-daouli-open.mp3 lokey=46 hikey=46 pitch_keycenter=46 lovel=0 hivel=127 volume=-2 ampeg_release=0.53
+<region> sample=47-wood.mp3 lokey=47 hikey=47 pitch_keycenter=47 lovel=0 hivel=127 volume=-8 ampeg_release=0.03
