@@ -1,0 +1,115 @@
+{
+ "ver": 1,
+ "sounds": [
+  {
+   "id": "birds",
+   "file": "birds.mp3",
+   "bytes": 384671,
+   "sec": 32,
+   "lic": "Public domain",
+   "by": "stephan",
+   "title": "Birdsong mild sunny day",
+   "src": "https://commons.wikimedia.org/wiki/File:Birdsong_mild_sunny_day.ogg",
+   "g": 1
+  },
+  {
+   "id": "cicadas",
+   "file": "cicadas.mp3",
+   "bytes": 336711,
+   "sec": 28,
+   "lic": "CC0 1.0",
+   "by": "Ngguls",
+   "title": "蝉鸣",
+   "src": "https://commons.wikimedia.org/wiki/File:%E8%9D%89%E9%B8%A3.ogg",
+   "g": 1
+  },
+  {
+   "id": "crickets",
+   "file": "crickets.mp3",
+   "bytes": 348936,
+   "sec": 29,
+   "lic": "Public domain",
+   "by": "hc",
+   "title": "Country night noise",
+   "src": "https://commons.wikimedia.org/wiki/File:Country_night_noise.ogg",
+   "g": 1
+  },
+  {
+   "id": "fire",
+   "file": "fire.mp3",
+   "bytes": 252701,
+   "sec": 21,
+   "lic": "Public domain",
+   "by": "ezwa",
+   "title": "Dry grass burning in open fireplace",
+   "src": "https://commons.wikimedia.org/wiki/File:Dry_grass_burning_in_open_fireplace.ogg",
+   "g": 1
+  },
+  {
+   "id": "rain",
+   "file": "rain.mp3",
+   "bytes": 456769,
+   "sec": 38,
+   "lic": "Public domain",
+   "by": "ezwa",
+   "title": "Rain (1)",
+   "src": "https://commons.wikimedia.org/wiki/File:Rain_(1).ogg",
+   "g": 1
+  },
+  {
+   "id": "river",
+   "file": "river.mp3",
+   "bytes": 168691,
+   "sec": 14,
+   "lic": "Public domain",
+   "by": "stephan",
+   "title": "Shallow small river with stony riverbed",
+   "src": "https://commons.wikimedia.org/wiki/File:Shallow_small_river_with_stony_riverbed.ogg",
+   "g": 1
+  },
+  {
+   "id": "stream",
+   "file": "stream.mp3",
+   "bytes": 84681,
+   "sec": 7,
+   "lic": "Public domain",
+   "by": "stephan",
+   "title": "Welling rivulet in the woods",
+   "src": "https://commons.wikimedia.org/wiki/File:Welling_rivulet_in_the_woods.ogg",
+   "g": 1
+  },
+  {
+   "id": "thunder",
+   "file": "thunder.mp3",
+   "bytes": 900956,
+   "sec": 75,
+   "lic": "Public domain",
+   "by": "stephan",
+   "title": "Storm thunderbolts",
+   "src": "https://commons.wikimedia.org/wiki/File:Storm_thunderbolts.ogg",
+   "g": 1
+  },
+  {
+   "id": "waves",
+   "file": "waves.mp3",
+   "bytes": 420720,
+   "sec": 35,
+   "lic": "Public domain",
+   "by": "earthcalling",
+   "title": "On a pebble beach",
+   "src": "https://commons.wikimedia.org/wiki/File:On_a_pebble_beach.ogg",
+   "g": 1
+  },
+  {
+   "id": "window",
+   "file": "window.mp3",
+   "bytes": 840769,
+   "sec": 70,
+   "lic": "Public domain",
+   "by": "cori",
+   "title": "Rain against the window",
+   "src": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg",
+   "g": 1
+  }
+ ]
+}

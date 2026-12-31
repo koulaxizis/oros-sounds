@@ -66,5 +66,28 @@ sidx.groups.forEach((g) => {
 });
 if (!fs.existsSync(path.join(sroot, "LICENSE.txt"))) fail("samples: LICENSE.txt");
 console.log(nsamples + " single sounds in " + sidx.groups.length + " groups");
+// ambient/: real recordings for the Sound Mixer (MIX-M2). The same rules as
+// the Mixer's recClean: an entry that breaks one is dropped there silently,
+// so it fails here.
+const aroot = path.join(__dirname, "..", "ambient");
+const aidx = JSON.parse(fs.readFileSync(path.join(aroot, "index.json"), "utf8"));
+const aseen = new Set();
+if (aidx.ver !== 1) fail("ambient: ver");
+aidx.sounds.forEach((x) => {
+  if (!/^[a-z0-9]{2,20}$/.test(x.id) || aseen.has(x.id)) fail("ambient: id " + x.id);
+  aseen.add(x.id);
+  if (x.file !== x.id + ".mp3") fail("ambient: " + x.id + " file");
+  if (!/^(CC0 1\.0|Public domain)$/.test(x.lic)) fail("ambient: " + x.id + " licence " + x.lic);
+  if (!/^https:\/\/commons\.wikimedia\.org\/wiki\/File:[^\s<>"]{1,250}$/.test(x.src)) fail("ambient: " + x.id + " src");
+  if (!x.by || !x.title) fail("ambient: " + x.id + " credit");
+  if (!(typeof x.g === "number" && x.g > 0 && x.g <= 4)) fail("ambient: " + x.id + " g");
+  const f = path.join(aroot, x.file);
+  if (!fs.existsSync(f)) return fail("ambient: missing " + x.file);
+  const n = fs.statSync(f).size;
+  if (n !== x.bytes || n < MIN_SAMPLE || n > 6e6) fail("ambient: bytes " + x.file);
+});
+fs.readdirSync(aroot).filter((f) => /\.mp3$/.test(f)).forEach((f) => { if (!aseen.has(f.replace(/\.mp3$/, ""))) fail("ambient: unused " + f); });
+if (!fs.existsSync(path.join(aroot, "LICENSE.txt"))) fail("ambient: LICENSE.txt");
+console.log(aidx.sounds.length + " real recordings for the Sound Mixer");
 console.log(idx.packs.length + " packs, " + (idx.packs.reduce((n, p) => n + p.bytes, 0) / 1e6).toFixed(1) + " MB" + (bad ? ", " + bad + " problems" : ", ok"));
 process.exit(bad ? 1 : 0);

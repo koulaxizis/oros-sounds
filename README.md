@@ -37,6 +37,17 @@ keeps the chosen pack on the device after the first download.
 |---|---|---|
 | VS Chamber Orchestra: Community Edition (percussion, upright piano), from this repository's own `packs/` | CC0 1.0 | 15 in `ui/` |
 
+`ambient/index.json` lists real recordings for the orOS Sound Mixer (rain,
+thunder, waves, fire, birds and more): with «Real recordings» on, the Mixer
+plays one instead of its synthesized sound of the same id, downloads it the
+first time and then plays it offline. Each is a seamless loop of 7 to 75 s,
+loudness-matched, MP3 96 kb/s, under 1 MB. `ambient/LICENSE.txt` credits each
+file; the Mixer shows the same credits.
+
+| Source | Licence | Sounds |
+|---|---|---|
+| [Wikimedia Commons](https://commons.wikimedia.org) field recordings, each named with its author and page in `ambient/LICENSE.txt` (most from PDSounds.org) | CC0 1.0 or public domain | in `ambient/` |
+
 Only sources without grey areas go here: CC0, public domain, or CC BY with
 the credit carried in the pack. Studio lists the pack in the song's credits
 on Export.
@@ -51,6 +62,7 @@ node tools/build-salamander.js <SalamanderGrandPiano checkout>
 node tools/build-samples.js <VSCO-2-CE checkout>
 node tools/build-ui.js            # from packs/, needs ffmpeg
 node tools/build-kits.js          # synthesizes the kit-* drum kits, needs ffmpeg
+node tools/build-ambient.js       # Mixer recordings from Commons (tools/ambient.json), needs ffmpeg
 node tools/check.js
 ```
 
@@ -58,9 +70,12 @@ The builder keeps at most two velocity layers (the louder ones) and the first
 round robin, trims leading silence, cuts long tails with a fade and encodes
 MP3 (LAME V2, 44.1 kHz), so a whole instrument is a few MB. `tools/check.js`
 checks the index, the files, and that every note and velocity in a pack's
-range plays exactly one region.
+range plays exactly one region. `tools/build-ambient.js` asks Commons for
+each file's licence and refuses anything that is not CC0 or public domain;
+`tools/check.js` checks `ambient/` with the same rules the Mixer uses.
 
 ## Licence
 
 The tools are MIT (see `LICENSE`). Each pack carries its own licence in
-`LICENSE.txt`; the VSCO 2 CE samples are CC0 1.0.
+`LICENSE.txt`; the VSCO 2 CE samples are CC0 1.0, the recordings in
+`ambient/` CC0 1.0 or public domain.
