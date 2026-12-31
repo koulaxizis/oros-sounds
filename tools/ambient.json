@@ -1,0 +1,14 @@
+{
+ "sounds": [
+  {"id": "rain", "file": "Rain (1).ogg", "start": 1, "len": 38},
+  {"id": "window", "file": "Rain against the window.ogg", "start": 2, "len": 70},
+  {"id": "thunder", "file": "Storm thunderbolts.ogg", "start": 25, "len": 75},
+  {"id": "waves", "file": "On a pebble beach.ogg", "start": 1, "len": 35},
+  {"id": "stream", "file": "Welling rivulet in the woods.ogg", "start": 0.5, "len": 7},
+  {"id": "river", "file": "Shallow small river with stony riverbed.ogg", "start": 0.5, "len": 14},
+  {"id": "fire", "file": "Dry grass burning in open fireplace.ogg", "start": 1, "len": 21},
+  {"id": "birds", "file": "Birdsong mild sunny day.ogg", "start": 1, "len": 32},
+  {"id": "crickets", "file": "Country night noise.ogg", "start": 1, "len": 29},
+  {"id": "cicadas", "file": "蝉鸣.ogg", "start": 1, "len": 28}
+ ]
+}

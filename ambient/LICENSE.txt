@@ -1,0 +1,14 @@
+Real recordings for the orOS Sound Mixer, from Wikimedia Commons.
+Each one is CC0 1.0 or in the public domain, as its Commons page states;
+cut, looped, loudness-matched and encoded as MP3 by tools/build-ambient.js.
+
+birds.mp3: "Birdsong mild sunny day" by stephan, Public domain, https://commons.wikimedia.org/wiki/File:Birdsong_mild_sunny_day.ogg
+cicadas.mp3: "蝉鸣" by Ngguls, CC0 1.0, https://commons.wikimedia.org/wiki/File:%E8%9D%89%E9%B8%A3.ogg
+crickets.mp3: "Country night noise" by hc, Public domain, https://commons.wikimedia.org/wiki/File:Country_night_noise.ogg
+fire.mp3: "Dry grass burning in open fireplace" by ezwa, Public domain, https://commons.wikimedia.org/wiki/File:Dry_grass_burning_in_open_fireplace.ogg
+rain.mp3: "Rain (1)" by ezwa, Public domain, https://commons.wikimedia.org/wiki/File:Rain_(1).ogg
+river.mp3: "Shallow small river with stony riverbed" by stephan, Public domain, https://commons.wikimedia.org/wiki/File:Shallow_small_river_with_stony_riverbed.ogg
+stream.mp3: "Welling rivulet in the woods" by stephan, Public domain, https://commons.wikimedia.org/wiki/File:Welling_rivulet_in_the_woods.ogg
+thunder.mp3: "Storm thunderbolts" by stephan, Public domain, https://commons.wikimedia.org/wiki/File:Storm_thunderbolts.ogg
+waves.mp3: "On a pebble beach" by earthcalling, Public domain, https://commons.wikimedia.org/wiki/File:On_a_pebble_beach.ogg
+window.mp3: "Rain against the window" by cori, Public domain, https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg
